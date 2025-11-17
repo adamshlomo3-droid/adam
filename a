@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Empire Carpet & Upholstery Cleaning</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #ffffff;
+color: #333333;
+text-align: center;
+}
+
+/* GOLD BUTTON */
+.button-gold {
+display: inline-block;
+padding: 15px 30px;
+margin: 10px;
+font-size: 20px;
+font-weight: bold;
+color: #ffffff;
+background: linear-gradient(135deg, #d4af37, #f5d76e);
+text-decoration: none;
+border-radius: 50px;
+box-shadow: 0 4px 12px rgba(212,175,55,0.4);
+transition: 0.3s;
+}
+.button-gold:hover {
+transform: scale(1.06);
+box-shadow: 0 6px 18px rgba(212,175,55,0.6);
+}
+
+/* TITLES */
+.section-title {
+font-size: 32px;
+font-weight: bold;
+color: #d4af37;
+margin-bottom: 10px;
+}
+
+/* SECTIONS */
+.section {
+padding: 50px 20px;
+}
+
+.gray-bg {
+background-color: #f5f5f5;
+}
+
+/* SERVICE GRID */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 25px;
+max-width: 900px;
+margin: auto;
+}
+
+.box {
+border: 2px solid #d4af37;
+border-radius: 12px;
+padding: 25px;
+background-color: #ffffff;
+font-size: 18px;
+}
+
+.footer {
+background-color: #333333;
+color: white;
+padding: 30px 10px;
+font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="section">
+<h1 style="color:#d4af37; font-size:48px; font-weight:bold;">
+Empire Carpet & Upholstery Cleaning
+</h1>
+<h2 style="color:#333333; font-size:24px;">
+Premium Carpet, Sofa & Mattress Cleaning in New York
+</h2>
+
+<br>
+
+<a class="button-gold" href="tel:18189212536">📞 CALL NOW</a>
+<a class="button-gold" href="https://wa.me/18189212536">💬 WHATSAPP</a>
+<a class="button-gold" href="sms:18189212536">💬 SMS</a>
+</div>
+
+<!-- WHY CHOOSE US -->
+<div class="section">
+<div class="section-title">Why Choose Us</div>
+<p>✔ Deep Steam Extraction Cleaning</p>
+<p>✔ Same-Day Service Available</p>
+<p>✔ Professional Technicians</p>
+<p>✔ Affordable Prices & Specials</p>
+<p>✔ 100% Satisfaction Guarantee</p>
+</div>
+
+<!-- SERVICES -->
+<div class="section gray-bg">
+<div class="section-title">Our Services</div>
+<div class="grid">
+<div class="box">Carpet Cleaning</div>
+<div class="box">Sofa & Sectional Cleaning</div>
+<div class="box">Mattress Deep Cleaning</div>
+<div class="box">Area Rug Cleaning</div>
+<div class="box">Chair & Upholstery Cleaning</div>
+<div class="box">Wall-to-Wall Carpet Extraction</div>
+</div>
+</div>
+
+<!-- SPECIAL DEALS -->
+<div class="section">
+<div class="section-title">Special Deals for Today</div>
+<div class="grid">
+<div class="box">
+⭐ Sofa Cleaning <br><br>
+<b>From $99</b>
+</div>
+<div class="box">
+⭐ Mattress Deep Clean <br><br>
+<b>From $69</b>
+</div>
+<div class="box">
+⭐ Rug + Sofa Combo <br><br>
+<b>Special Discount</b>
+</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="section gray-bg">
+<div class="section-title">Contact Us Today</div>
+
+<a class="button-gold" href="tel:18189212536">📞 Call: 818-921-2536</a>
+<a class="button-gold" href="https://wa.me/18189212536">💬 WhatsApp Chat</a>
+<a class="button-gold" href="sms:18189212536">💬 SMS</a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+Empire Carpet & Upholstery Cleaning<br>
+Serving NYC & Surrounding Areas<br>
+Phone: 818-921-2536
+</div>
+
+</body>
+</html>
